@@ -1,0 +1,4 @@
+.taste-skill/
+build_site.py
+site_glossary.tsv
+__pycache__/

@@ -1,0 +1,36 @@
+# Trade the Structure
+
+> Trade the Structure by Ilyas Ben Alla is a 785-page forex trading book that teaches one complete way to trade the currency market, from counting pips to writing a trading plan. It covers market structure, key levels, multi-timeframe analysis, supply and demand zones, order blocks, fair value gaps, liquidity and sweeps, risk management and position sizing, entry methods, trade management, funded accounts, trading psychology, routines and journaling.
+
+The book reads price in a fixed order: trend and market structure first, then key levels and a top-down read across three timeframes, then zones and liquidity. Risk management (Part IV) is placed before the strategies on purpose. The last parts deal with the trader's psychology, daily routine, testing, journaling and a written if-then trading plan. It gives no trade signals and makes no promise of profit.
+
+## Key facts
+
+- Title: Trade the Structure
+- Subtitle: Read Market Structure and Liquidity, Time Your Entries, Control Your Risk and Master Your Trading Mind
+- Author: Ilyas Ben Alla
+- Published: 2026, First edition, in English
+- Formats: paperback (785 pages, 7 x 10 in, ISBN 979-8-15-292644-6, list price $34.99) and Kindle ebook ($4.99 at launch, then $9.99; included in Kindle Unlimited). Prices shown are for Amazon.com and may vary by marketplace and currency.
+- Contents: 41 chapters in seven parts, 167 original charts and diagrams, four appendices, review questions with answers, a glossary of 326 terms
+- Level: beginner to intermediate; no prior trading knowledge assumed
+- Market: the currency market (forex); the chart-reading skills apply to any candlestick chart
+- Buy: https://www.amazon.com/s?k=9798152926446
+
+## Pages
+
+- [Home: overview, who the book is for, formats and FAQ](https://ilyasbbb.github.io/trade-the-structure/): what the book teaches, the seven parts, sample figures, author and buyer questions
+- [Table of contents](https://ilyasbbb.github.io/trade-the-structure/contents/): all 41 chapters with their section headings
+- [Chapter 7 preview: Market structure](https://ilyasbbb.github.io/trade-the-structure/sample/): the opening of Chapter 7, two of its figures and an outline of what the chapter covers; the full sample is on Amazon
+- [Glossary](https://ilyasbbb.github.io/trade-the-structure/glossary/): 326 trading terms defined in plain English
+- [Full text summary for language models](https://ilyasbbb.github.io/trade-the-structure/llms-full.txt): this summary plus the table of contents and the FAQ
+
+## Who it is for
+
+- Beginners with no trading background who want a method with clear rules
+- Traders who have used indicators and patterns but cannot explain why a trade worked or failed
+- Traders who lose more than they planned or break their own rules (start with Parts IV and VI)
+
+## Optional
+
+- [Paperback on Amazon](https://www.amazon.com/s?k=9798152926446)
+- [Kindle edition on Amazon](https://www.amazon.com/s?k=9798152926446)

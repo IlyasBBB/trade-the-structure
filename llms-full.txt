@@ -1,0 +1,189 @@
+# Trade the Structure: Read Market Structure and Liquidity, Time Your Entries, Control Your Risk and Master Your Trading Mind
+
+By Ilyas Ben Alla. Website: https://ilyasbbb.github.io/trade-the-structure/
+
+## Key facts
+
+- Title: Trade the Structure
+- Subtitle: Read Market Structure and Liquidity, Time Your Entries, Control Your Risk and Master Your Trading Mind
+- Author: Ilyas Ben Alla
+- Published: 2026, First edition, in English
+- Formats: paperback (785 pages, 7 x 10 in, ISBN 979-8-15-292644-6, list price $34.99) and Kindle ebook ($4.99 at launch, then $9.99; included in Kindle Unlimited). Prices shown are for Amazon.com and may vary by marketplace and currency.
+- Contents: 41 chapters in seven parts, 167 original charts and diagrams, four appendices, review questions with answers, a glossary of 326 terms
+- Level: beginner to intermediate; no prior trading knowledge assumed
+- Market: the currency market (forex); the chart-reading skills apply to any candlestick chart
+- Buy: https://www.amazon.com/s?k=9798152926446
+
+## Description
+
+Trade the Structure teaches one complete way to trade the currency market, from your first pip count to a written trading plan. It is for beginners who want a method with clear rules, and for traders who have tried indicators and patterns and still cannot say why a trade worked or failed.
+
+The book starts with the mechanics: how a pair is quoted, pips and lots, order types and a clean chart. It then teaches you to read price in a fixed order. Trend and market structure come first, then key levels and a top-down read across three timeframes. From there you move to supply and demand zones, order blocks, fair value gaps, liquidity, sweeps, flip zones and the four phases a trend moves through.
+
+Risk comes before strategy. You learn to place the stop where the trade idea is proven wrong, size every position from that stop, cap what one day can cost you and judge each trade in R. Only then do the entry methods arrive: pullback entries into zones, a daily bias read from candle closes, precision entries on the lower timeframes, the trend line bounce and the management of open trades, including funded account rules.
+
+The last two parts deal with the person at the screen. They cover fear and greed, revenge trading, beliefs about money, realistic expectations, a daily routine, testing and journaling. The closing chapters walk you through writing your own if-then trading plan.
+
+The book has 41 chapters in seven parts and more than 160 original charts and diagrams. Every chapter ends with review questions, and the answers are at the back.
+
+Trading carries a high risk of loss. This book teaches a method and the habits needed to apply it. It does not promise profits.
+
+## What the reader learns to do
+
+- Read a quote, count pips and price a position (Part I)
+- Mark the trend, the swings and the key levels (Part II)
+- Find zones and the stops clustered around them (Part III)
+- Set the stop first, then size the trade from it (Part IV)
+- Go from a daily bias down to an entry trigger (Part V)
+- Notice fear and revenge before they reach the order (Part VI)
+- Write an if-then plan you can follow on a tired day (Part VII)
+
+## Why the book is ordered this way
+
+**Step 1: structure before zones.** A zone or an entry signal only means something once you know whether price is rising, falling or flat. So the trend and its structure come first.
+
+**Step 2: risk before strategy.** Part IV comes ahead of the entry methods. By the time you meet an entry, you already know where the trade is wrong and how large it should be.
+
+**Step 3: the trader, then the plan.** Knowing a pattern and acting on it after a loss are two different skills. The book teaches both, then has you write the rules down as a plan.
+
+## Table of contents
+
+### Part I: Foundations
+
+What the currency market is, how accounts and orders work, a clean chart, and how to read a candle and a short list of candle patterns with clear rules.
+
+- Chapter 1: How the currency market works (What the currency market is; Reading a currency pair quote; Who moves the market; Majors, minors and exotics; Choosing the pairs you watch; What technical analysis can and cannot do; Edge: method, money management and mindset)
+- Chapter 2: Pips, lots, orders and accounts (Pips and pipettes; Lots and the value of a pip; Long, short, stop loss and take profit; Demo and live accounts; Market orders and pending orders; Spreads, costs, balance and equity; Watching and adjusting an open position)
+- Chapter 3: Setting up your charts (A workspace built for clear decisions; Symbols, chart types and timeframe settings; Making the chart easy on the eyes; Layouts, windows and templates; Drawing and measuring tools; Planning and placing a trade from the chart; Watch lists, alerts and the economic calendar)
+- Chapter 4: Reading a candlestick (Why candles come first; The parts of a candle; What a candle's timeframe means; Wicks show rejected prices; Bodies, conviction and momentum)
+- Chapter 5: Candle patterns with clear rules (A few patterns are enough; Objective candle signals; The three-line strike; Multiple rejections at a level; Morning star and evening star; The marubozu; Three white soldiers and three black crows; The five patterns side by side)
+
+### Part II: Reading the chart
+
+Trends and trend lines, market structure, support and resistance, the top-down read across timeframes, structure shifts at key levels, indicators and chart patterns.
+
+- Chapter 6: Trends and trend lines (Uptrends, downtrends and ranges; An objective test for the trend; Drawing a trend line; Two rules that keep a trend line honest; Channels and labeled lines; Moving averages as a quick trend read; Do not fight the trend)
+- Chapter 7: Market structure (Why structure comes first; Impulses, pullbacks and swing points; Breaks of structure and valid swings; The swing range; Swing structure and internal structure; Strong and weak highs and lows; The market shift)
+- Chapter 8: Key levels: support and resistance (What support and resistance are; Finding the levels that matter; When levels switch roles: break and retest; Trading a break and retest; Reading candles at a key level; Never enter in the middle of a range; Stacking confluence)
+- Chapter 9: Timeframes and the top-down read (Matching timeframes to how long you hold; Three timeframes, three jobs; How timeframes nest inside each other; Confirm high, execute low)
+- Chapter 10: Trading structure shifts at key levels (One model, read the same way every time; The structure shift at a key level; Short-term, intermediate-term and long-term swings; Entries inside the leg; The execution model across three timeframes; Session windows and a written action plan)
+- Chapter 11: Indicators and Fibonacci tools (What indicators are for; Average true range; Moving averages; RSI and divergence; Fibonacci retracement; Fibonacci extensions and five-wave trends; Valuation oscillators; Combining trend, an area of value and a candle signal; The limits of any indicator)
+- Chapter 12: Double tops, flags and triangles (What chart patterns are; Double bottoms and double tops; Trading double bottoms and tops; From a quiet range to a breakout; Flags; Ascending and descending triangles)
+
+### Part III: Zones, liquidity and order flow
+
+Where large orders wait, why stop losses attract price, how a zone switches roles, what order flow charts show, and the four phases a trend moves through.
+
+- Chapter 13: Supply and demand zones (Ranges, imbalance and where zones come from; Supply zones and demand zones; Drawing a zone: range method and pivot method; A first zone trade; What makes a zone high quality; Premium and discount; Near zones, extreme zones and mitigated zones; Checking the higher timeframe for opposing zones)
+- Chapter 14: Order blocks and fair value gaps (Order blocks and how they differ from zones; Four tests for a valid order block; Order blocks inside a trending move; Spotting a fair value gap; Six conditions for a strong gap; A complete gap trade)
+- Chapter 15: Liquidity and inducements (What liquidity is and why institutions need it; Where liquidity rests; Trend lines and obvious levels as liquidity; Double tops and bottoms as bait; Reading liquidity on your chart; Inducements: liquidity built on purpose)
+- Chapter 16: Sweeps and runs (Two possible outcomes at every pool; Anatomy of a sweep; Liquidity runs; Four checks to tell a sweep from a run; Trading after a sweep; Worked trades through an inducement)
+- Chapter 17: When zones flip (What a flip zone is; Supply-to-demand flips; Demand-to-supply flips; A worked flip trade; Reading the reaction at the zone; Has the flip taken liquidity?; When the flip fails: the extreme zone; Entering after the sweep: aggressive or conservative)
+- Chapter 18: Order flow and footprint charts (What order flow shows; The auction: balance and imbalance; Limit orders, market orders and the order book; From candles to footprint charts; Delta, totals and absorption; Using footprints at a point of interest)
+- Chapter 19: The four-phase market cycle (The cycle and who is in control; Three timeframes for reading the phase; Phase one: with the swing and the internal structure; Phase two: against both; Phase three: selling the pullback; Phase four: anticipating the end of the pullback; The four phases on one chart; What follows an expansion; Market conditions and changing environments)
+
+### Part IV: Risk and money management
+
+Stops and targets, risk per trade, position size and leverage, R multiples and win rate. It comes before the strategies on purpose.
+
+- Chapter 20: Stop losses and profit targets (Decide the exit before the entry; Where the stop goes: structure, not comfort; Stops sized to volatility; Fixed R targets and technical targets; Projecting targets from earlier swings; Never widen a stop to avoid a loss; A different view: no fixed profit targets)
+- Chapter 21: Risk per trade (Risk management is survival; Three rules for every trade; What a losing streak does to an account; Risk capital: only money you can afford to lose; Think about the downside first; Two stages of a trader's risk; Exposure caps and daily loss limits; Thin markets and extreme days)
+- Chapter 22: Position size and leverage (The amount at risk is not the position size; Three inputs for the lot size; Working out the size with a calculator; When to change your risk; Leverage)
+- Chapter 23: R multiples and win rate (Reward to risk and the R multiple; Judging every trade in R; The minimum reward to risk; Win rate and reward work together; Losing streaks and market tendencies)
+
+### Part V: Strategies and execution
+
+Entry types, the path from a higher-timeframe narrative to a trigger, daily bias, precision entries, scalping, the trend line bounce, trade management and funded accounts.
+
+- Chapter 24: Where and when to enter (Buy low, sell high; Waiting out the pullback; Confirmation on the lower timeframe; Risk entries; Confirmation entries; Breakout or retest: a choice in every method; The two confirmations that matter most)
+- Chapter 25: From the big picture to the entry (Several entries inside one trend; Step one: the higher-timeframe story; Step two: mark the zones, set alerts, wait; Step three: the lower-timeframe trigger; Targets, then hands off; The same pattern at every scale)
+- Chapter 26: Bias from the daily candle (Let the higher-timeframe candle pick the side; Forming the daily bias; Confirming on the structure timeframe; Points of interest inside the move; Entries on the lower timeframe; Stops and targets; Worked examples)
+- Chapter 27: Precision entries (Every chart pointing the same way; Where will the pullback start?; Waiting for the turn; Choosing the entry point of interest; Dropping to the one-minute chart; Realistic targets; Riding a trend that keeps climbing)
+- Chapter 28: Scalping the lower timeframes (Two timeframes and three questions; Why the near zone usually fails first; Entering from a swept flip zone; A worked scalping sequence; Trade duration and refinement)
+- Chapter 29: Trading the trend line bounce (A method built on one tool; Drawing the lines from the monthly chart down; How price reacts at a line; Entry, stop and risk; Trailing the stop along the line; How the trade ends)
+- Chapter 30: Managing open trades (Manage every trade the same way; Partial profits, break-even and trailing stops; Why traders cut winners and hold losers; Adding to a winning position; A simple trend method that few could follow; Letting winners run)
+- Chapter 31: Trading a funded account (Why traders use funded accounts; How an evaluation works; Before you pay for a challenge; A risk ladder for the evaluation; Keeping and growing the funded account)
+
+### Part VI: The trader's mind
+
+How the brain reacts to risk and uncertainty, fear and greed, beliefs about money, discipline and realistic expectations.
+
+- Chapter 32: The trading brain and uncertainty (Why the mind decides results; An old brain in a new arena; The illusion of control; Seeing patterns that are not there; Why the inner work is worth doing; Living with not knowing)
+- Chapter 33: Fear, greed and emotional control (Emotions run the show; Fear; Hope, and feeling it at the wrong moment; Greed; Shame and guilt; Noticing emotion in the body; Breathing and mindfulness; Three steps to master an emotion; Losses, streaks and euphoria)
+- Chapter 34: Beliefs, money and identity (Belief comes before action; How beliefs form and how to shift them; Inherited beliefs about worth and competence; Money, scarcity and what money stands for; Failure, worth and self-compassion; Personality and the need to win)
+- Chapter 35: Discipline and independent thinking (Doing what the losing majority will not do; Hesitation, forced trades and the failure cycle; The disciplined self in charge; Perfectionism; Perform the process, not the outcome; Confidence and discipline before, during and after a trade; Following the plan when it is uncomfortable)
+- Chapter 36: Realistic expectations (Nobody starts out profitable; Income follows capital; How few traders succeed, and why; A trading mind is not a business mind; Learning from the right sources; A style that fits your life; Trading as a long game)
+
+### Part VII: Routine, review and the plan
+
+A daily routine, habits that protect your focus, testing and journaling, and a written if-then plan boiled down to a single chart.
+
+- Chapter 37: The trading day routine (Three routines in a trading day; Before the session; Preparing your mind; During the session: alerts, sessions and breaks; Organizing several markets)
+- Chapter 38: Focus and healthy habits (Focus multiplies your time; Winning the morning; Awareness and meditation; Food, rest and energy; All in: finishing what you start; Shaping your environment)
+- Chapter 39: Test it, then review it (Three ways to test a method; Backtesting honestly with bar replay; Why journaling matters; What to record; Learning from losses; Holding up a mirror; Monthly, quarterly and yearly reviews)
+- Chapter 40: Writing your trading plan (Why a mechanical plan beats feel; Choosing and mastering one method; Mechanical, with a little judgment; Writing the entry rules; Writing the exit, management and risk rules; A four-step framework for any style)
+- Chapter 41: A simplified one-chart plan (Trade from the written plan; Five steps on one chart; Exit and capital rules; Pairs, sessions and clearing the chart; A full checklist walkthrough; The whole book on one page)
+
+### Back matter
+
+- Appendix A: Checklists
+- Appendix B: Trading plan template
+- Appendix C: Routines
+- Appendix D: Reference tables
+- Answers to the review questions
+- Glossary
+- About the author
+
+## Frequently asked questions
+
+### Do I need trading experience?
+
+No. Every term is explained where it first appears, starting with how a pair is quoted and what a pip is. If you know the basics, the early chapters go quickly.
+
+### Which markets does the book cover?
+
+The currency market. The examples use currency pairs, and the book notes that stock, index and crypto charts use the same candles and read the same way.
+
+### Do I need paid trading indicators?
+
+A charting platform and a demo account are enough. The method reads price on a clean chart, and Chapter 11 covers indicators as supporting tools, with their limits.
+
+### Does the book teach position sizing?
+
+Yes, in Part IV, before any entry method: place the stop where the idea is proven wrong, size from that stop, and judge each trade in R multiples.
+
+### Does the book have exercises?
+
+Every chapter ends with a summary and review questions, answered at the back. Four appendices hold checklists, a plan template, routines and reference tables.
+
+### How do the paperback and the Kindle book differ?
+
+The text is the same. The paperback is 785 pages at 7 x 10 inches with grayscale figures, separated by shade and hatching. The Kindle edition shows them in color.
+
+### Is the book in Kindle Unlimited?
+
+Yes. Members read the Kindle edition at no extra cost. Otherwise it costs $4.99 at launch, then $9.99. The paperback lists at $34.99. Prices shown are for Amazon.com and may vary by marketplace and currency.
+
+### Does the book give signals or promise profits?
+
+No. It gives conditions: if the chart looks like this, the method acts this way and risks this much. Every method in it can lose, and losing runs are normal.
+
+### What does the book leave out?
+
+It names no broker, platform or product and gives no trade calls. It is not financial advice, and it asks you to rehearse each rule on a demo account first.
+
+### Does the book cover funded trading accounts?
+
+Chapter 31 explains how a two-phase evaluation works, how to step risk up and down through it, and how to protect a funded account with a profit buffer.
+
+## About the author
+
+Ilyas Ben Alla is a data science engineer and a graduate of the prestigious École Centrale. He placed his first trades as a student in the preparatory classes, the demanding two-year track in mathematics and science that prepares for the engineering school exams. Four years on, he still trades, and he takes positions in many kinds of markets.
+
+His engineering work turns data into decisions, and he wrote the book with the same discipline. Terms get a definition before they are used. Rules are put in writing before a trade. Every result is recorded so it can be measured. That approach runs through the checklists, the plan template and the chapters on testing and on reviewing your trades.
+
+He wrote it to pass on what trading has taught him to readers who want structure in how they read price and handle risk.
+
+## Risk notice
+
+Trading financial instruments carries a high risk of loss and is not suitable for everyone. This book is for education only. It is not financial, investment or tax advice, and nothing in it is a recommendation to buy or sell anything. Past results, real or simulated, do not guarantee future results.
