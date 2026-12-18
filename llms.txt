@@ -34,3 +34,8 @@ The book reads price in a fixed order: trend and market structure first, then ke
 
 - [Paperback on Amazon](https://www.amazon.com/dp/B0HWM8D8YR)
 - [Kindle edition on Amazon](https://www.amazon.com/dp/B0HWMKP8H9)
+
+## Articles by the author
+
+- [How to read market structure: swing highs and lows, breaks of structure and market shifts](https://medium.com/@ilyasbenalla/how-to-read-market-structure-swing-highs-and-lows-breaks-of-structure-and-market-shifts-e7dc0726757c)
+- [All articles on Medium](https://medium.com/@ilyasbenalla)
