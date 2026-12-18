@@ -14,7 +14,7 @@ The book reads price in a fixed order: trend and market structure first, then ke
 - Contents: 41 chapters in seven parts, 167 original charts and diagrams, four appendices, review questions with answers, a glossary of 326 terms
 - Level: beginner to intermediate; no prior trading knowledge assumed
 - Market: the currency market (forex); the chart-reading skills apply to any candlestick chart
-- Buy: https://www.amazon.com/s?k=9798152926446
+- Buy: https://www.amazon.com/dp/B0HWM8D8YR
 
 ## Pages
 
@@ -32,5 +32,5 @@ The book reads price in a fixed order: trend and market structure first, then ke
 
 ## Optional
 
-- [Paperback on Amazon](https://www.amazon.com/s?k=9798152926446)
-- [Kindle edition on Amazon](https://www.amazon.com/s?k=9798152926446)
+- [Paperback on Amazon](https://www.amazon.com/dp/B0HWM8D8YR)
+- [Kindle edition on Amazon](https://www.amazon.com/dp/B0HWMKP8H9)
